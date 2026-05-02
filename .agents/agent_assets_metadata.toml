@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "6l722UH5FX_kFrvazLJGW"
+uri = "file://artifacts/nearlink/assets/images/icon.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "oh3J6zd2ibPyhBq2ViaTY"
+uri = "file://artifacts/nearlink/assets/images/splash-icon.png"
+type = "image"
+title = "generated_image"

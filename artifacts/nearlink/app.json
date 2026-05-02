@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "NearLink",
+    "slug": "nearlink",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "nearlink",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0E1A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.nearlink.app",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "NearLink uses Bluetooth to discover and communicate with nearby users without internet",
+        "NSLocationWhenInUseUsageDescription": "Location helps NearLink show you people nearby",
+        "NSCameraUsageDescription": "Camera is used to scan QR codes for instant connections",
+        "NSMicrophoneUsageDescription": "Microphone is used for voice messages",
+        "NSPhotoLibraryUsageDescription": "Access photos to set your profile picture"
+      }
+    },
+    "android": {
+      "package": "com.nearlink.app",
+      "permissions": [
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_ADVERTISE",
+        "ACCESS_WIFI_STATE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_NETWORK_STATE",
+        "INTERNET",
+        "CAMERA",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://replit.com/"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser",
+      "expo-camera"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "NearLink"
+version = "1.0.0"
+id = "artifacts/nearlink"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 18395
+
+[services.development]
+run = "pnpm --filter @workspace/nearlink run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/nearlink", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/nearlink", "run", "serve" ]
+
+[services.env]
+PORT = "18395"
+BASE_PATH = "/"
